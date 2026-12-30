@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320">
+ <defs>
+  <path id="star" d="M0-19Q2-2 17 0Q2 2 0 19Q-2 2-17 0Q-2-2 0-19"/>
+  <path id="cross" d="M-9 0H9M0-9V9" stroke="#1E2421"/>
+ </defs>
+ <g transform="translate(303 164)">
+  <circle r="112" fill="#E3B23C"/>
+  <g fill="none" stroke="#1E2421">
+   <circle r="126"/><circle r="140" stroke-dasharray="2 6" stroke-width="4"/>
+   <path d="M-290 0H280M0-165V160" stroke-dasharray="7 6"/>
+   <ellipse rx="288" ry="68" transform="rotate(-23)"/>
+   <ellipse rx="265" ry="83" transform="rotate(16)" stroke-dasharray="5 5"/>
+  </g>
+  <g transform="rotate(-23)">
+   <path d="M-270 23Q-90 94 180-19Q-82 120-270 23" fill="#D94E34"/>
+   <path fill="#234f73" stroke="#F4EFE6" stroke-width="3" d="M-132 12L-63-2-118-81-91-80 18-16 112-23Q153-23 161-14Q155-3 112 0L26 7-75 96-102 98-49 13-130 25-160 56-175 56-157 20-185-15-166-15Z"/>
+  </g>
+  <circle cx="-227" cy="49" r="10" fill="#D94E34"/>
+  <use href="#star" x="-183" y="-85"/><use href="#star" x="174" y="66" fill="#D94E34"/>
+  <use href="#cross" x="246" y="108"/><use href="#cross" x="-249" y="-111"/>
+ </g>
+</svg>
